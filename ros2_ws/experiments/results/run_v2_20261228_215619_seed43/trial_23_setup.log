@@ -1,0 +1,4 @@
+Attempt 1: data: true
+Pose verification error: Command '['gz', 'model', '-m', 'pick_cube', '--pose']' timed out after 5 seconds
+Attempt 2: data: true
+Actual position: (0.504, -0.126, 0.27), Verified: True

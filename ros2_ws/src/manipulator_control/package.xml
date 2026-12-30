@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+
+<package format="3">
+
+  <name>manipulator_control</name>
+
+  <version>0.1.0</version>
+
+  <description>
+    Vision-guided robotic manipulator arm,
+    gripper and planning scene control.
+  </description>
+
+  <maintainer email="karthigeyan1908@gmail.com">
+    Karthigeyan S
+  </maintainer>
+
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>
+    ament_cmake
+  </buildtool_depend>
+
+  <depend>rclcpp</depend>
+
+  <depend>
+    moveit_ros_planning_interface
+  </depend>
+
+  <depend>moveit_msgs</depend>
+  <depend>shape_msgs</depend>
+  <depend>geometry_msgs</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+
+</package>

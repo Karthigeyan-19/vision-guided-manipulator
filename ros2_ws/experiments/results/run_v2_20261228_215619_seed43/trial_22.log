@@ -1,0 +1,64 @@
+[INFO] [1798475860.710297070] [moveit_3418364799.moveit.ros.rdf_loader]: Loaded robot model in 610.604 seconds
+[INFO] [1798475860.710666377] [moveit_3418364799.moveit.core.robot_model]: Loading robot model 'panda'...
+[WARN] [1798475860.715100451] [moveit_3418364799.moveit.ros.robot_model_loader]: No kinematics plugins defined. Fill and load kinematics.yaml!
+[INFO] [1798475861.884752189] [moveit_3418364799.moveit.ros.move_group_interface]: Ready to take commands for planning group panda_arm.
+[INFO] [1798475861.916003681] [moveit_3418364799.moveit.ros.move_group_interface]: Ready to take commands for planning group hand.
+[INFO] [1798475861.917534183] [pick_place]: VISION-GUIDED MODE
+[INFO] [1798475861.919696074] [pick_place]: Waiting for stable object detection...
+[INFO] [1798475862.722359541] [pick_place]: Detected cube centre: X=0.5565 Y=-0.1689 Z=0.2700
+[INFO] [1798475862.722508155] [pick_place]: Grasp target: X=0.5565 Y=-0.1689 Z=0.3750
+[INFO] [1798475862.722525375] [pick_place]: Starting pick-and-place sequence
+[INFO] [1798475862.722588238] [pick_place]: Open gripper: Planning...
+[INFO] [1798475862.722846969] [moveit_3418364799.moveit.ros.move_group_interface]: MoveGroup action client/server ready
+[INFO] [1798475862.723798661] [moveit_3418364799.moveit.ros.move_group_interface]: Planning request accepted
+[INFO] [1798475862.746700999] [moveit_3418364799.moveit.ros.move_group_interface]: Planning request complete!
+[INFO] [1798475862.746947467] [moveit_3418364799.moveit.ros.move_group_interface]: time taken to generate plan: 0.0145288 seconds
+[INFO] [1798475862.748133647] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request accepted
+[INFO] [1798475862.806040417] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request success!
+[INFO] [1798475862.806772798] [pick_place]: Open gripper: Completed
+[INFO] [1798475863.306969324] [pick_place]: Approach cube: Planning...
+[INFO] [1798475863.307519938] [moveit_3418364799.moveit.ros.move_group_interface]: MoveGroup action client/server ready
+[INFO] [1798475863.308945882] [moveit_3418364799.moveit.ros.move_group_interface]: Planning request accepted
+[INFO] [1798475863.347932996] [moveit_3418364799.moveit.ros.move_group_interface]: Planning request complete!
+[INFO] [1798475863.348283630] [moveit_3418364799.moveit.ros.move_group_interface]: time taken to generate plan: 0.0277244 seconds
+[INFO] [1798475863.350090373] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request accepted
+[INFO] [1798475866.420167018] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request success!
+[INFO] [1798475866.420293417] [pick_place]: Approach cube: Completed
+[INFO] [1798475866.928591631] [pick_place]: Descend towards cube: Cartesian path 100.00%
+[INFO] [1798475866.929175025] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request accepted
+[INFO] [1798475869.081704780] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request success!
+[INFO] [1798475869.082660918] [pick_place]: Descend towards cube: Completed
+[INFO] [1798475869.582960726] [pick_place]: Grasp cube: Planning...
+[INFO] [1798475869.583391262] [moveit_3418364799.moveit.ros.move_group_interface]: MoveGroup action client/server ready
+[INFO] [1798475869.584160037] [moveit_3418364799.moveit.ros.move_group_interface]: Planning request accepted
+[INFO] [1798475869.607247354] [moveit_3418364799.moveit.ros.move_group_interface]: Planning request complete!
+[INFO] [1798475869.607327194] [moveit_3418364799.moveit.ros.move_group_interface]: time taken to generate plan: 0.00913777 seconds
+[INFO] [1798475869.608715064] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request accepted
+[INFO] [1798475869.725508341] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request success!
+[INFO] [1798475869.726291797] [pick_place]: Grasp cube: Completed
+[INFO] [1798475870.231391945] [pick_place]: Lift cube: Cartesian path 100.00%
+[INFO] [1798475870.232168474] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request accepted
+[INFO] [1798475872.243502818] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request success!
+[INFO] [1798475872.243756882] [pick_place]: Lift cube: Completed
+[INFO] [1798475872.743850922] [pick_place]: Lift movement completed.
+[INFO] [1798475875.755951881] [pick_place]: Transfer cube: Cartesian path 100.00%
+[INFO] [1798475875.756268584] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request accepted
+[INFO] [1798475879.215717293] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request success!
+[INFO] [1798475879.215775142] [pick_place]: Transfer cube: Completed
+[INFO] [1798475879.719751000] [pick_place]: Lower cube: Cartesian path 100.00%
+[INFO] [1798475879.720031448] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request accepted
+[INFO] [1798475881.928267405] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request success!
+[INFO] [1798475881.928958994] [pick_place]: Lower cube: Completed
+[INFO] [1798475882.429116361] [pick_place]: Open gripper: Planning...
+[INFO] [1798475882.429313468] [moveit_3418364799.moveit.ros.move_group_interface]: MoveGroup action client/server ready
+[INFO] [1798475882.429602291] [moveit_3418364799.moveit.ros.move_group_interface]: Planning request accepted
+[INFO] [1798475882.456183031] [moveit_3418364799.moveit.ros.move_group_interface]: Planning request complete!
+[INFO] [1798475882.457102075] [moveit_3418364799.moveit.ros.move_group_interface]: time taken to generate plan: 0.0225237 seconds
+[INFO] [1798475882.457375273] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request accepted
+[INFO] [1798475882.660931193] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request success!
+[INFO] [1798475882.661367331] [pick_place]: Open gripper: Completed
+[INFO] [1798475883.166884160] [pick_place]: Retreat: Cartesian path 100.00%
+[INFO] [1798475883.167204546] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request accepted
+[INFO] [1798475885.322770850] [moveit_3418364799.moveit.ros.move_group_interface]: Execute request success!
+[INFO] [1798475885.323684300] [pick_place]: Retreat: Completed
+[INFO] [1798475885.823825590] [pick_place]: All requested robot movements completed!
